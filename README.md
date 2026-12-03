@@ -61,3 +61,7 @@ Updates are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Ideas that would fi
 - Per-project settings
 
 MIT licensed.
+
+---
+
+Made with [Claude Code](https://claude.com/claude-code) by buggypather.
