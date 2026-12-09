@@ -1,4 +1,4 @@
-# Contributing to notify-me-claude
+# Contributing to notify-me-dude
 
 Updates are welcome: bug fixes, new features, support for more systems, better wording. Here's how to send one.
 

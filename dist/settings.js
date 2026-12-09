@@ -1,4 +1,4 @@
-// Which notifications are on (all, to start with), kept in ~/.notify-me-claude.json.
+// Which notifications are on (all, to start with), kept in ~/.notify-me-dude.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
@@ -10,7 +10,7 @@ export const KIND_INFO = {
     finished: 'Claude finished',
     input: 'Claude is waiting for your answer',
 };
-export const SETTINGS = join(homedir(), '.notify-me-claude.json');
+export const SETTINGS = join(homedir(), '.notify-me-dude.json');
 const DEFAULTS = { on: { started: true, permission: true, replied: true, finished: true, input: true }, sound: true };
 export function readSettings() {
     try {

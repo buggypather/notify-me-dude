@@ -9,7 +9,7 @@ import { noteFor } from './events.js';
 import { notify } from './notify.js';
 import { readSettings } from './settings.js';
 const WAIT_MS = 2500;
-const stampFile = (session) => join(tmpdir(), 'notify-me-claude', `${session.replace(/[^\w-]/g, '')}.stop`);
+const stampFile = (session) => join(tmpdir(), 'notify-me-dude', `${session.replace(/[^\w-]/g, '')}.stop`);
 async function main() {
     let raw = '';
     for await (const chunk of process.stdin)
@@ -17,7 +17,7 @@ async function main() {
     const e = JSON.parse(raw || '{}');
     const session = e.session_id ?? 'session';
     if (e.hook_event_name === 'Stop') {
-        mkdirSync(join(tmpdir(), 'notify-me-claude'), { recursive: true });
+        mkdirSync(join(tmpdir(), 'notify-me-dude'), { recursive: true });
         writeFileSync(stampFile(session), String(Date.now()));
     }
     const note = noteFor(e);

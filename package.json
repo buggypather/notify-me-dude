@@ -1,10 +1,10 @@
 {
-  "name": "notify-me-claude",
+  "name": "notify-me-dude",
   "version": "1.0.0",
   "description": "Desktop notifications when Claude Code starts working, needs your permission, replies while still working, or finishes.",
   "type": "module",
   "bin": {
-    "notify-me-claude": "dist/cli.js"
+    "notify-me-dude": "dist/cli.js"
   },
   "files": [
     "dist",
@@ -32,7 +32,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/buggypather/notify-me-claude"
+    "url": "https://github.com/buggypather/notify-me-dude"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

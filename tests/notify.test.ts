@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { describeRequest, noteFor, short } from '../src/events';
 import { macScript, windowsScript } from '../src/notify';
 
-describe('notify-me-claude', () => {
+describe('notify-me-dude', () => {
   it('turns events into the four notifications', () => {
     expect(noteFor({ hook_event_name: 'UserPromptSubmit', cwd: '/x/fm', prompt: 'Fix the bug\nplease' })).toEqual({ kind: 'started', title: 'Claude is working · fm', body: 'Fix the bug' });
     expect(noteFor({ hook_event_name: 'PermissionRequest', tool_name: 'Bash', tool_input: { command: 'rm -rf dist' } })?.body).toBe('Run: rm -rf dist');

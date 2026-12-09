@@ -1,4 +1,6 @@
-# notify-me-claude
+# notify-me-dude
+
+_An unofficial, community tool for [Claude Code](https://claude.com/product/claude-code). Not made by, endorsed by or affiliated with Anthropic._
 
 Desktop notifications from Claude Code, so you can do something else while it works. It tells you when Claude:
 
@@ -21,8 +23,8 @@ You need [Node.js](https://nodejs.org) 18 or newer. If you installed Claude Code
 **As a Claude Code plugin (recommended).** In Claude Code:
 
 ```
-/plugin marketplace add buggypather/notify-me-claude
-/plugin install notify-me-claude@notify-me-claude
+/plugin marketplace add buggypather/notify-me-dude
+/plugin install notify-me-dude@notify-me-dude
 ```
 
 Then restart Claude Code.
@@ -32,14 +34,14 @@ Then restart Claude Code.
 ## Choosing which ones
 
 ```
-npx notify-me-claude status            which notifications are on
-npx notify-me-claude off started       turn one off: started, permission, replied, finished, input, or all
-npx notify-me-claude on all            turn them back on
-npx notify-me-claude sound off         quiet notifications
-npx notify-me-claude test              show a test notification
+npx notify-me-dude status            which notifications are on
+npx notify-me-dude off started       turn one off: started, permission, replied, finished, input, or all
+npx notify-me-dude on all            turn them back on
+npx notify-me-dude sound off         quiet notifications
+npx notify-me-dude test              show a test notification
 ```
 
-If `npx notify-me-claude` isn't found, run `node <plugin folder>/dist/cli.js` with the same words. Settings live in `~/.notify-me-claude.json`.
+If `npx notify-me-dude` isn't found, run `node <plugin folder>/dist/cli.js` with the same words. Settings live in `~/.notify-me-dude.json`.
 
 ## If you don't see them
 
@@ -50,7 +52,7 @@ If `npx notify-me-claude` isn't found, run `node <plugin folder>/dist/cli.js` wi
 - **macOS:** the first time, allow notifications for **Script Editor** in System Settings → Notifications.
 - **Linux:** check that `notify-send` works on its own: `notify-send hello`.
 
-`npx notify-me-claude test` is the quickest check.
+`npx notify-me-dude test` is the quickest check.
 
 ## Contributing
 
